@@ -1,0 +1,7 @@
+[build]
+  # pnpm build also regenerates the search embeddings, which needs Gemini credits.
+  command = "pnpm exec next build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"

@@ -2,8 +2,6 @@ import './global.css'
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import { Navbar } from './components/nav'
-import { Analytics } from '@vercel/analytics/react'
-import { SpeedInsights } from '@vercel/speed-insights/next'
 import Footer from './components/footer'
 import { Providers } from './components/providers'
 import { SearchChatModal } from './components/search-chat-modal'
@@ -107,8 +105,6 @@ export default function RootLayout({
             }))}
           />
         </Providers>
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   )
